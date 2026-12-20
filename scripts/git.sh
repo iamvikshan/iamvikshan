@@ -46,7 +46,7 @@ fi
 READ_TIMEOUT=60
 
 # Git identity configuration - single source of truth
-# These are exported so other scripts (e.g., .husky/pre-commit) can source this file
+# These are exported so other scripts (e.g., .githooks/pre-commit) can source this file
 export GIT_USER="iamvikshan"
 export GIT_EMAIL="103361575+iamvikshan@users.noreply.github.com"
 BASHRC_FILE="$HOME/.bashrc"
